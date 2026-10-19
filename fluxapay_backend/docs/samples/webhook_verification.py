@@ -186,6 +186,8 @@ def create_fastapi_webhook_handler():
     from fastapi import FastAPI, Request, HTTPException
     from fastapi.responses import JSONResponse
 
+import utils.transport
+import utils.session
     app = FastAPI()
 
     @app.post('/webhooks/fluxapay')
